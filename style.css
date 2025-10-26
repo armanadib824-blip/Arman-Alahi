@@ -1,0 +1,319 @@
+/* গ্লোবাল স্টাইল এবং ফন্ট */
+@import url('https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&display=swap');
+
+:root {
+    --primary-color: #5d4037; /* গাঢ় বাদামী (Writer/Elegant Look) */
+    --secondary-color: #8d6e63; /* হালকা বাদামী */
+    --accent-color: #ff9800; /* অ্যাকসেন্ট কালার (কমলা) */
+    --text-color: #333;
+    --light-bg: #f5f5f5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Tiro Bangla', serif;
+    color: var(--text-color);
+    line-height: 1.6;
+    background-color: white;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* বাটন স্টাইল */
+.btn-main, .btn-secondary {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-main {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-main:hover {
+    background-color: #4e342e;
+}
+
+.btn-secondary {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #fb8c00;
+}
+
+/* হেডার ও নেভিগেশন */
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    color: white;
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+.nav-menu ul {
+    list-style: none;
+    display: flex;
+}
+
+.nav-menu ul li a {
+    color: white;
+    padding: 10px 15px;
+    display: block;
+    transition: background-color 0.3s;
+}
+
+.nav-menu ul li a:hover {
+    background-color: var(--secondary-color);
+}
+
+/* হ্যামবার্গার মেনু বাটন (মোবাইলে দেখাবে) */
+.menu-toggle {
+    display: none; 
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+/* হিরো সেকশন */
+.hero {
+    background-color: var(--light-bg);
+    text-align: center;
+    padding: 100px 0;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}
+
+.hero h3 {
+    color: var(--secondary-color);
+    margin-bottom: 30px;
+    font-weight: normal;
+}
+
+/* সেকশন টাইটেল */
+.section-title {
+    text-align: center;
+    font-size: 2.5em;
+    color: var(--primary-color);
+    margin-bottom: 50px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background-color: var(--accent-color);
+}
+
+/* আমার সম্পর্কে সেকশন */
+.about {
+    padding: 80px 0;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.profile-pic {
+    flex: 1;
+    text-align: center;
+}
+
+.profile-pic img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.about-text {
+    flex: 2;
+}
+
+/* পোর্টফোলিও সেকশন */
+.portfolio {
+    background-color: var(--light-bg);
+    padding: 80px 0;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.portfolio-item {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+    border-left: 5px solid var(--accent-color);
+}
+
+.portfolio-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.portfolio-item h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.read-more {
+    font-weight: bold;
+    color: var(--accent-color);
+    margin-top: 10px;
+    display: inline-block;
+}
+
+/* যোগাযোগ সেকশন */
+.contact {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.contact p {
+    margin-bottom: 20px;
+}
+
+#contact-form input[type="text"],
+#contact-form input[type="email"],
+#contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 1em;
+}
+
+#contact-form button {
+    border: none;
+    cursor: pointer;
+    width: auto;
+}
+
+/* ফুটার */
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.social-links a {
+    color: white;
+    font-size: 1.5em;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--accent-color);
+}
+
+/* ==================================== */
+/* মিডিয়া কোয়েরি (রেসপনসিভ ডিজাইন) */
+/* ==================================== */
+
+@media (max-width: 768px) {
+    /* হেডার ও নেভিগেশন */
+    .menu-toggle {
+        display: block; /* মোবাইলে বাটন দেখাবে */
+    }
+
+    .nav-menu {
+        display: none; /* ডিফল্টভাবে মেনু লুকানো থাকবে */
+        width: 100%;
+        position: absolute;
+        top: 65px; /* হেডার নিচে */
+        left: 0;
+        background-color: var(--primary-color);
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    .nav-menu.active {
+        display: block; /* জাভাস্ক্রিপ্ট দিয়ে ক্লিক করলে দেখাবে */
+    }
+
+    .nav-menu ul {
+        flex-direction: column;
+        padding: 10px 0;
+    }
+
+    .nav-menu ul li a {
+        text-align: center;
+        padding: 15px;
+    }
+
+    /* হিরো সেকশন */
+    .hero {
+        padding: 70px 0;
+    }
+
+    .hero h1 {
+        font-size: 2em;
+    }
+
+    /* আমার সম্পর্কে সেকশন */
+    .about-content {
+        flex-direction: column; /* মোবাইলে উপাদানগুলো উপর-নিচে দেখাবে */
+        text-align: center;
+    }
+
+    .profile-pic img {
+        max-width: 80%;
+        margin-bottom: 20px;
+    }
+
+    /* পোর্টফোলিও গ্রিড মোবাইলের জন্য ঠিক করার দরকার নেই কারণ auto-fit ব্যবহার করা হয়েছে */
+}

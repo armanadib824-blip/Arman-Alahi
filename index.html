@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[আরমান এলাহী] - সাহিত্য পোর্টফোলিও</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="#home">[আরমান এলাহী]</a>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle Navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home">হোম</a></li>
+                    <li><a href="#about">আমার সম্পর্কে</a></li>
+                    <li><a href="#portfolio">লেখালেখি</a></li>
+                    <li><a href="#contact">যোগাযোগ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <p>স্বাগতম,</p>
+                <h1>শব্দ দিয়ে আঁকা আমার ক্যানভাস</h1>
+                <h3>আমি একজন **লেখক, কবি ও সৃজনশীল কন্টেন্ট স্রষ্টা**।</h3>
+                <a href="#portfolio" class="btn-main">আমার কাজ দেখুন</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">আমার সম্পর্কে</h2>
+            <div class="about-content">
+                <div class="profile-pic">
+                    <img src="profile.jpg" alt="[আরমান এলাহী]-এর ছবি"> 
+                </div>
+                <div class="about-text">
+                    <p>আমি [আরমান এলাহী], একজন সাহিত্যপ্রেমী এবং গত [4] বছর ধরে বাংলা সাহিত্য ও কন্টেন্ট নিয়ে কাজ করছি। আমার লেখায় মানুষ, সমাজ, প্রকৃতি এবং অনুভূতির প্রতিচ্ছবি দেখা যায়।</p>
+                    <p>আমার এই পোর্টফোলিওতে আপনারা আমার নির্বাচিত কবিতা, জীবনধারা নিয়ে লেখা প্রবন্ধ এবং অন্যান্য সৃষ্টিশীল কন্টেন্ট খুঁজে পাবেন। প্রতিটি লেখাই আমার গভীর ভাবনা এবং পর্যবেক্ষণ থেকে উঠে আসা।</p>
+                    <a href="#contact" class="btn-secondary">যোগাযোগ করুন</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">আমার লেখালেখি</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <h3>কবিতা: একলা বিকেল</h3>
+                    <p>শহুরে ভিড়ে হারানো এক বিকেলের নিস্তব্ধতা নিয়ে লেখা একটি কবিতা। অনুভূতির গভীরতা এবং শব্দের খেলা রয়েছে এই লেখায়।</p>
+                    <a href="#" class="read-more">পড়ুন <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="portfolio-item">
+                    <h3>প্রবন্ধ: কৃত্রিম বুদ্ধিমত্তা ও সৃজনশীলতা</h3>
+                    <p>বর্তমানের সবচেয়ে আলোচিত বিষয় AI কিভাবে মানব সৃজনশীলতাকে প্রভাবিত করছে—তার বিশ্লেষণ।</p>
+                    <a href="#" class="read-more">পড়ুন <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="portfolio-item">
+                    <h3>ব্লগ: আমার প্রথম লেখার অভিজ্ঞতা</h3>
+                    <p>লেখার জগতে আমার প্রথম দিকের চ্যালেঞ্জ এবং অনুপ্রেরণা নিয়ে ব্যক্তিগত অভিজ্ঞতা।</p>
+                    <a href="#" class="read-more">পড়ুন <i class="fas fa-arrow-right"></i></a>
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">যোগাযোগ</h2>
+            <p>আপনার কোনো প্রশ্ন, পরামর্শ বা কাজের প্রস্তাব থাকলে নিচে ফর্মটি পূরণ করুন:</p>
+            <form id="contact-form">
+                <input type="text" placeholder="আপনার নাম" required>
+                <input type="email" placeholder="আপনার ইমেইল" required>
+                <textarea placeholder="আপনার বার্তা লিখুন..." rows="5" required></textarea>
+                <button type="submit" class="btn-main">বার্তা পাঠান</button>
+            </form>
+            <div id="form-message" style="margin-top: 15px; color: green; display: none;">বার্তাটি পাঠানো হয়েছে! ধন্যবাদ।</div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <p>&copy; 2025 [আরমান এলাহী]। সর্বস্বত্ব সংরক্ষিত।</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
